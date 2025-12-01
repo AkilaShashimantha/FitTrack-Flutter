@@ -114,4 +114,4 @@ Contributions are welcome! Feel free to open an issue or submit a pull request i
 
 ---
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by Akila Shashimantha
